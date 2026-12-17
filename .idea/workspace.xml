@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="749f2510-e3db-4d0a-9b08-3641dcbd88a9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/assignment1se2313/src/MyApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/assignment1se2313/src/MyApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assignment1se2313/src/models/Point.java" beforeDir="false" afterPath="$PROJECT_DIR$/assignment1se2313/src/models/Point.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assignment1se2313/src/models/Shape.java" beforeDir="false" afterPath="$PROJECT_DIR$/assignment1se2313/src/models/Shape.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assignment1se2313/src/source" beforeDir="false" afterPath="$PROJECT_DIR$/assignment1se2313/src/source" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/assignment1se2313" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000009706" />
+      <entry key="MS500" value="1.0080131121998348" />
+      <entry key="S2" value="1.694822975196951" />
+      <entry key="S5" value="3.06301214602461" />
+      <entry key="S10" value="4.5680475367733955" />
+      <entry key="S30" value="6.958649619753562" />
+      <entry key="S60" value="8.811827771302074" />
+      <entry key="M2" value="14.158588206609808" />
+      <entry key="M5" value="33.452618000355365" />
+      <entry key="M10" value="60.734843897290745" />
+      <entry key="M15" value="86.97376940711624" />
+      <entry key="M30" value="153.98072800719422" />
+      <entry key="H1" value="229.55236766383186" />
+      <entry key="H2" value="289.2338695592695" />
+      <entry key="H4" value="327.1924731635585" />
+      <entry key="D1" value="364.002018315132" />
+      <entry key="W1" value="370.8436723347256" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.49944390026875E-80" />
+      <entry key="S2" value="1.6560301778044105E-20" />
+      <entry key="S5" value="1.741910346206808E-8" />
+      <entry key="S10" value="1.8579450750628445E-4" />
+      <entry key="S30" value="0.11444599477249227" />
+      <entry key="S60" value="0.760115617453936" />
+      <entry key="M2" value="2.6646171723855576" />
+      <entry key="M5" value="8.240131934486632" />
+      <entry key="M10" value="13.837853605615116" />
+      <entry key="M15" value="17.253520919974747" />
+      <entry key="M30" value="22.844110633411123" />
+      <entry key="H1" value="27.326507702694688" />
+      <entry key="H2" value="30.308404056450872" />
+      <entry key="H4" value="32.05230979215078" />
+      <entry key="D1" value="33.659930384942925" />
+      <entry key="W1" value="33.95102173791577" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.12242753719898633" />
+      <entry key="MS500" value="0.6634632696032287" />
+      <entry key="S2" value="1.5150326906475726" />
+      <entry key="S5" value="2.8793461185566467" />
+      <entry key="S10" value="4.38397064215535" />
+      <entry key="S30" value="6.948706567423292" />
+      <entry key="S60" value="9.482905893339248" />
+      <entry key="M2" value="16.747632694041737" />
+      <entry key="M5" value="41.623333549662505" />
+      <entry key="M10" value="74.51540586783653" />
+      <entry key="M15" value="104.1766258040276" />
+      <entry key="M30" value="176.78406650816257" />
+      <entry key="H1" value="256.849682429917" />
+      <entry key="H2" value="319.5241555323655" />
+      <entry key="H4" value="359.23459588903927" />
+      <entry key="D1" value="397.6600676964778" />
+      <entry key="W1" value="404.79442048265105" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NGp4vDNAFSPYQUtnjWi2wwjRIC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.MyApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/projects/java/assigment1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "D:/projects/java/assigment1/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="749f2510-e3db-4d0a-9b08-3641dcbd88a9" name="Changes" comment="" />
+      <created>1796883070463</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796883070463</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/assignment1se2313/src/MyApplication.java</url>
+          <line>19</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
